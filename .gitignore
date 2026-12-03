@@ -12,4 +12,6 @@ build/
 .env
 .env.*
 !.env.example
-!.PLAN.md
+PLAN.md
+REVIEW_DA_LAM.md
+KIEN_THUC_AI_LLM.md
